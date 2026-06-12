@@ -1,0 +1,14 @@
+# Ignore a single specific file
+secret_config.json
+
+# Ignore an entire folder (always add a trailing slash)
+node_modules/
+log/
+
+# Ignore all files ending with a specific extension (using wildcards)
+*.log
+*.tmp
+
+# Exception: Ignore all .log files, but DO NOT ignore important.log
+*.log
+!important.log
